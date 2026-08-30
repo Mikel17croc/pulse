@@ -1,0 +1,15 @@
+{
+  "name": "pulse-backend",
+  "version": "1.0.0",
+  "description": "Backend fetch script for the Pulse Live World Snapshot Board. Pulls live earthquake data from USGS, enriches it with weather from Open-Meteo, and upserts it into Supabase.",
+  "main": "fetchData.js",
+  "type": "module",
+  "scripts": {
+    "start": "node fetchData.js",
+    "fetch": "node fetchData.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "dotenv": "^16.4.5"
+  }
+}
